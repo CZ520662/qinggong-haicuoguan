@@ -6,12 +6,12 @@
   <meta name="description" content="清宫海错馆：以中、英、德三语阅览聂璜《海错图》的绘画、原文与现代博物学考证。">
   <meta name="theme-color" content="#173f3e">
   <title>清宫海错馆 · The Qing Marine Cabinet</title>
-  <link rel="stylesheet" href="styles.css?v=21">
-  <link rel="stylesheet" href="dynamic-fishing.css?v=22">
+  <link rel="stylesheet" href="styles.css?v=37">
+  <link rel="stylesheet" href="dynamic-fishing.css?v=24">
   <script defer src="data.js?v=5"></script>
   <script defer src="dishes.js?v=2"></script>
   <script defer src="kin.js?v=2"></script>
-  <script defer src="app.js?v=32"></script>
+  <script defer src="app.js?v=42"></script>
   <script defer src="vendor/three.min.js"></script>
   <script defer src="cangming/map-satellite.js?v=2"></script>
   <script defer src="cangming-fly.js?v=3"></script>
@@ -45,7 +45,7 @@
       <button class="nav-item" type="button" data-page="bony" data-i18n="navBony">硬骨类厅</button>
       <button class="nav-item" type="button" data-page="soft" data-i18n="navSoft">软骨&amp;软体类厅</button>
       <button class="nav-item" type="button" data-page="other" data-i18n="navOther">其他海兽厅</button>
-      <button class="nav-item nav-return" type="button" data-page="fish" id="nav-return-fishing" data-i18n="navReturnFishing">返回垂钓</button>
+      <button class="nav-item" type="button" data-page="fish" data-i18n="navFishing">沧海垂钓</button>
     </nav>
 
     <div class="language-switch" role="group" aria-label="语言 / Language / Sprache / 言語 / Langue / Язык">
@@ -59,12 +59,19 @@
   </header>
 
   <main id="main">
-    <button class="museum-return" id="museum-return" type="button" data-page="fish" data-i18n-aria="navReturnFishing">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m5-5-5 5 5 5"/></svg>
-      <span data-i18n="navReturnFishing">返回垂钓</span>
-    </button>
     <section class="page intro-page is-active" data-page-panel="intro" aria-labelledby="intro-heading">
       <div class="intro-hero">
+        <svg class="hero-filter" width="0" height="0" aria-hidden="true" focusable="false">
+          <filter id="hero-water-warp" x="-6%" y="-6%" width="112%" height="112%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.006 0.018" numOctaves="2" seed="7" result="noise">
+              <animate attributeName="baseFrequency" dur="16s" values="0.006 0.018;0.01 0.026;0.006 0.018" repeatCount="indefinite"></animate>
+            </feTurbulence>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="16" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+          </filter>
+        </svg>
+        <div class="hero-water" aria-hidden="true"></div>
+        <div class="hero-ripple" aria-hidden="true"></div>
+        <div class="hero-wash" aria-hidden="true"></div>
         <div class="hero-content">
           <p class="eyebrow" data-i18n="heroEyebrow">故宫经典 · 数字博物志</p>
           <h1 id="intro-heading"><span data-i18n="heroTitleTop">清宫</span><em data-i18n="heroTitleBottom">海错馆</em></h1>
@@ -95,13 +102,18 @@
           <p class="preface-index" aria-hidden="true">序</p>
         </header>
         <figure class="atlas-figure">
-          <div class="map-frame">
-            <img class="map-base" src="%E4%B8%AD%E5%9B%BD%E5%8F%8A%E5%91%A8%E8%BE%B9%E5%9B%BD%E5%AE%B6%E6%B5%B7%E5%B2%B8%E7%BA%BF%E5%9C%B0%E5%9B%BE.png" alt="中国及周边国家海岸线地图" loading="lazy">
-            <div class="atlas-overlay" id="atlas-overlay"></div>
+          <div class="atlas-layout">
+            <div class="map-frame">
+              <div class="map-crop">
+                <img class="map-base" src="%E4%B8%AD%E5%9B%BD%E5%8F%8A%E5%91%A8%E8%BE%B9%E5%9B%BD%E5%AE%B6%E6%B5%B7%E5%B2%B8%E7%BA%BF%E5%9C%B0%E5%9B%BE.png" alt="中国及周边国家海岸线地图" loading="lazy">
+                <div class="atlas-overlay" id="atlas-overlay"></div>
+              </div>
+            </div>
+            <aside class="atlas-panel" id="atlas-panel" aria-live="polite"></aside>
           </div>
           <figcaption class="atlas-caption">
             <strong data-i18n="atlasTitle">海错分布图</strong>
-            <span data-i18n="atlasHint">红点编号即馆藏序号，点按红点可直接展阅该物种；分布依馆藏所载海域整理。</span>
+            <span data-i18n="atlasHint">红点编号即馆藏序号；点按红点，右侧先呈现简要档案，可连续点按比较，需细读时再展阅馆藏。</span>
           </figcaption>
         </figure>
         <blockquote class="preface-quote" data-i18n="quote">“厥贡盐縘，海物惟错。”<cite>——《尚书·禹贡》</cite></blockquote>
