@@ -76,7 +76,7 @@ const TRAD_TO_SIMP = { "魚": "鱼", "貝": "贝", "鯨": "鲸", "鮫": "鲛", "
 const UI = {
   zh: {
     skip: "跳至正文", siteTitle: "清宫海错馆", siteSubtitle: "清宫海错图 · 数字博物志", menu: "展开导航",
-    navIntro: "潜入海水·前言", navReturnFishing: "返回垂钓", navBony: "硬骨类厅", navSoft: "软骨&软体类厅", navOther: "其他海兽厅", navChat: "与聂璜对话",
+    navIntro: "潜入海水·前言", navFishing: "沧海垂钓", navBony: "硬骨类厅", navSoft: "软骨&软体类厅", navOther: "其他海兽厅", navChat: "与聂璜对话",
     heroEyebrow: "故宫经典 · 数字博物志", heroTitleTop: "清宫", heroTitleBottom: "海错馆",
     heroMotto: "一卷海错，半部沧溟。<br>循聂璜之笔，观古今之物。", enter: "潜入海水", readPreface: "展卷前言",
     statOriginal: "原录海错", statDigital: "编号馆藏", statLanguages: "阅览语言", prefaceEyebrow: "卷首 · 入海之前",
@@ -89,7 +89,7 @@ const UI = {
     items: "编号馆藏", searchPlaceholder: "检索古称、今称或拉丁学名", swipeHint: "左右滑动，点窗入藏", previous: "向前浏览", next: "向后浏览",
     noResults: "未寻得相应海错，请更换检索词。", unverified: "不可考", viewRecord: "展阅馆藏",
     catalogButton: "目录", catalogEyebrow: "全馆索引", catalogTitle: "馆藏目录", catalogHint: "馆藏编号 · 古称与学名", catalogVisited: "已展阅", catalogClose: "关闭目录",
-    quizEyebrow: "格物小问", quizQuestion: "以下哪一种生物是{name}的近亲？", quizCorrect: "答对", quizWrong: "答错", quizAnswer: "正确答案：{name}", quizSource: "分类依据：GBIF 物种名录", quizWiki: "维基百科", avatarPick: "设置我的头像", atlasTitle: "海错分布图", atlasHint: "红点编号即馆藏序号，点按红点可直接展阅该物种；分布依馆藏所载海域整理。",
+    quizEyebrow: "格物小问", quizQuestion: "以下哪一种生物是{name}的近亲？", quizCorrect: "答对", quizWrong: "答错", quizAnswer: "正确答案：{name}", quizSource: "分类依据：GBIF 物种名录", quizWiki: "维基百科", avatarPick: "设置我的头像", atlasTitle: "海错分布图", atlasHint: "红点编号即馆藏序号；点按红点，右侧先呈现简要档案，可连续点按比较，需细读时再展阅馆藏。", atlasPanelHint: "点按地图上的任一红点，右侧即呈现该物的简要档案；可连续点按，逐一比较不同海域的海错。", atlasPanelHabitats: "所载海域：",
     motionStatic: "静态展厅", motionDynamic: "动态展厅", motionModeLabel: "展厅浏览模式", motionKicker: "水墨沧海 · 循号观物", motionHint: "点按跃起的海错，展阅它的馆藏档案", motionPause: "暂停", motionResume: "继续", motionOpen: "展阅此物",
     backToHall: "返回展厅", collectionRecord: "馆藏档案", historicalName: "物种古称", alias: "物种古别称", modernName: "物种今称",
     englishName: "物种英文名称", latinName: "物种拉丁学名", painting: "《海错图》绘画", realPhoto: "物种真实肖像",
@@ -125,7 +125,7 @@ const UI = {
   },
   en: {
     skip: "Skip to content", siteTitle: "The Qing Marine Cabinet", siteSubtitle: "Catalog of Marine Creatures · A Digital Natural History", menu: "Open navigation",
-    navIntro: "Dive In · Preface", navReturnFishing: "Back to fishing", navBony: "Bony Fish", navSoft: "Cartilaginous & Molluscan", navOther: "Other Marine Animals", navChat: "Dialogue with Nie Huang",
+    navIntro: "Dive In · Preface", navFishing: "Sea Fishing", navBony: "Bony Fish", navSoft: "Cartilaginous & Molluscan", navOther: "Other Marine Animals", navChat: "Dialogue with Nie Huang",
     heroEyebrow: "A Palace Museum Classic · Digital Natural History", heroTitleTop: "Qing Marine", heroTitleBottom: "Cabinet",
     heroMotto: "An album of wonders, an ocean of knowledge.<br>Follow Nie Huang’s brush across centuries.", enter: "Dive into the sea", readPreface: "Unroll the preface",
     statOriginal: "original entries", statDigital: "catalogued exhibits", statLanguages: "reading languages", prefaceEyebrow: "Prologue · Before the descent",
@@ -138,7 +138,7 @@ const UI = {
     items: "catalogued exhibits", searchPlaceholder: "Search historical, modern or Latin names", swipeHint: "Scroll sideways; select a window", previous: "Previous specimens", next: "Next specimens",
     noResults: "No matching specimen. Please try another search.", unverified: "Unverified", viewRecord: "Open collection record",
     catalogButton: "Catalogue", catalogEyebrow: "Whole cabinet", catalogTitle: "Collection catalogue", catalogHint: "Number · Historical name & Latin", catalogVisited: "Viewed", catalogClose: "Close catalogue",
-    quizEyebrow: "A small question", quizQuestion: "Which of these creatures is a close relative of {name}?", quizCorrect: "Correct", quizWrong: "Not quite", quizAnswer: "Correct answer: {name}", quizSource: "Classification: GBIF species backbone", quizWiki: "Wikipedia", avatarPick: "Set my portrait", atlasTitle: "Distribution atlas", atlasHint: "Each red dot carries a collection number — tap it to open that species. Ranges follow the waters recorded in the collection.",
+    quizEyebrow: "A small question", quizQuestion: "Which of these creatures is a close relative of {name}?", quizCorrect: "Correct", quizWrong: "Not quite", quizAnswer: "Correct answer: {name}", quizSource: "Classification: GBIF species backbone", quizWiki: "Wikipedia", avatarPick: "Set my portrait", atlasTitle: "Distribution atlas", atlasHint: "Red dots carry collection numbers. Tap one to preview its file to the right; keep tapping to compare, and open the full record only when you wish to read on.", atlasPanelHint: "Tap any red dot to preview the creature here. Keep tapping to compare species across the seas.", atlasPanelHabitats: "Waters recorded: ",
     motionStatic: "Static gallery", motionDynamic: "Living gallery", motionModeLabel: "Gallery viewing mode", motionKicker: "An ink-wash sea · In collection order", motionHint: "Select a leaping creature to open its collection record", motionPause: "Pause", motionResume: "Resume", motionOpen: "View this specimen",
     backToHall: "Back to gallery", collectionRecord: "Collection record", historicalName: "Historical name", alias: "Historical alias", modernName: "Modern name",
     englishName: "English name", latinName: "Latin scientific name", painting: "Painting from the Hai Cuo Tu", realPhoto: "Modern portrait",
@@ -173,7 +173,7 @@ const UI = {
   },
   de: {
     skip: "Zum Inhalt springen", siteTitle: "Das Qing-Meereskabinett", siteSubtitle: "Katalog der Meereswesen · Digitale Naturkunde", menu: "Navigation öffnen",
-    navIntro: "Abtauchen · Vorwort", navReturnFishing: "Zurück zum Angeln", navBony: "Knochenfische", navSoft: "Knorpelfische & Weichtiere", navOther: "Weitere Meerestiere", navChat: "Gespräch mit Nie Huang",
+    navIntro: "Abtauchen · Vorwort", navFishing: "Hochsee-Angeln", navBony: "Knochenfische", navSoft: "Knorpelfische & Weichtiere", navOther: "Weitere Meerestiere", navChat: "Gespräch mit Nie Huang",
     heroEyebrow: "Ein Klassiker des Palastmuseums · Digitale Naturkunde", heroTitleTop: "Qing-Meeres", heroTitleBottom: "kabinett",
     heroMotto: "Ein Album voller Wunder, ein Ozean des Wissens.<br>Folgen Sie Nie Huangs Pinsel durch die Jahrhunderte.", enter: "In das Meer eintauchen", readPreface: "Vorwort aufrollen",
     statOriginal: "ursprüngliche Einträge", statDigital: "katalogisierte Exponate", statLanguages: "Sprachen", prefaceEyebrow: "Prolog · Vor dem Abtauchen",
@@ -186,7 +186,7 @@ const UI = {
     items: "katalogisierte Exponate", searchPlaceholder: "Historische, moderne oder lateinische Namen suchen", swipeHint: "Seitwärts blättern; Fenster auswählen", previous: "Frühere Exponate", next: "Weitere Exponate",
     noResults: "Kein passendes Exponat. Bitte ändern Sie den Suchbegriff.", unverified: "Nicht belegt", viewRecord: "Sammlungseintrag öffnen",
     catalogButton: "Katalog", catalogEyebrow: "Gesamtbestand", catalogTitle: "Sammlungskatalog", catalogHint: "Nummer · Historischer Name & Latein", catalogVisited: "Gesehen", catalogClose: "Katalog schließen",
-    quizEyebrow: "Kleine Frage", quizQuestion: "Welches dieser Wesen ist ein naher Verwandter von {name}?", quizCorrect: "Richtig", quizWrong: "Leider falsch", quizAnswer: "Richtige Antwort: {name}", quizSource: "Systematik: GBIF-Artenverzeichnis", quizWiki: "Wikipedia", avatarPick: "Mein Porträt wählen", atlasTitle: "Verbreitungsatlas", atlasHint: "Jeder rote Punkt trägt die Sammlungsnummer – Antippen öffnet die Art. Die Areale folgen den im Bestand genannten Gewässern.",
+    quizEyebrow: "Kleine Frage", quizQuestion: "Welches dieser Wesen ist ein naher Verwandter von {name}?", quizCorrect: "Richtig", quizWrong: "Leider falsch", quizAnswer: "Richtige Antwort: {name}", quizSource: "Systematik: GBIF-Artenverzeichnis", quizWiki: "Wikipedia", avatarPick: "Mein Porträt wählen", atlasTitle: "Verbreitungsatlas", atlasHint: "Rote Punkte tragen die Sammlungsnummern. Antippen zeigt rechts eine Kurzübersicht; mehrere Punkte lassen sich nacheinander vergleichen.", atlasPanelHint: "Tippen Sie auf einen roten Punkt, um hier eine Kurzübersicht zu sehen. Weitere Punkte lassen sich direkt nacheinander vergleichen.", atlasPanelHabitats: "Verzeichnete Gewässer: ",
     motionStatic: "Statische Galerie", motionDynamic: "Lebendige Galerie", motionModeLabel: "Ansicht der Galerie", motionKicker: "Tuschemeer · In Reihenfolge des Bestands", motionHint: "Wählen Sie ein springendes Wesen, um seinen Sammlungseintrag zu öffnen", motionPause: "Pause", motionResume: "Fortsetzen", motionOpen: "Dieses Exponat öffnen",
     backToHall: "Zurück zur Galerie", collectionRecord: "Sammlungsdokument", historicalName: "Historischer Name", alias: "Historischer Nebenname", modernName: "Moderner Name",
     englishName: "Englischer Name", latinName: "Lateinischer Artname", painting: "Malerei aus dem Hai Cuo Tu", realPhoto: "Moderne Abbildung",
@@ -221,7 +221,7 @@ const UI = {
   },
   ja: {
     skip: "本文へ移動", siteTitle: "清宮海錯館", siteSubtitle: "清宮海錯図 · デジタル博物誌", menu: "ナビゲーションを開く",
-    navIntro: "海に潜る・前言", navReturnFishing: "釣りに戻る", navBony: "硬骨類の間", navSoft: "軟骨＆軟体類の間", navOther: "その他の海獣の間", navChat: "聶璜と語る",
+    navIntro: "海に潜る・前言", navFishing: "海釣り", navBony: "硬骨類の間", navSoft: "軟骨＆軟体類の間", navOther: "その他の海獣の間", navChat: "聶璜と語る",
     heroEyebrow: "故宮の古典 · デジタル博物誌", heroTitleTop: "清宮", heroTitleBottom: "海錯館",
     heroMotto: "一巻の海錯、半部の滄溟。<br>聶璜の筆をたどり、古今の物を見る。", enter: "海に潜る", readPreface: "前言をひらく",
     statOriginal: "原録の海錯", statDigital: "収蔵番号", statLanguages: "閲覧言語", prefaceEyebrow: "巻頭 · 海に入る前に",
@@ -234,7 +234,7 @@ const UI = {
     items: "収蔵番号", searchPlaceholder: "古称・今称・ラテン名で検索", swipeHint: "左右にスクロールし、窓を選ぶ", previous: "前を見る", next: "次を見る",
     noResults: "該当する海錯が見つかりません。検索語を変えてください。", unverified: "考証不能", viewRecord: "館蔵を開く",
     catalogButton: "目録", catalogEyebrow: "全館索引", catalogTitle: "館蔵目録", catalogHint: "館蔵番号・古称と学名", catalogVisited: "既覧", catalogClose: "目録を閉じる",
-    quizEyebrow: "格物の問い", quizQuestion: "次のうち、{name}の近縁種はどれか？", quizCorrect: "正解", quizWrong: "不正解", quizAnswer: "正解：{name}", quizSource: "分類根拠：GBIF 種名録", quizWiki: "ウィキペディア", avatarPick: "自分の肖像を設定", atlasTitle: "海錯分布図", atlasHint: "赤い点の番号は館蔵番号です。点を押すとその生物の小窓が開きます。分布は館蔵の記載海域によります。",
+    quizEyebrow: "格物の問い", quizQuestion: "次のうち、{name}の近縁種はどれか？", quizCorrect: "正解", quizWrong: "不正解", quizAnswer: "正解：{name}", quizSource: "分類根拠：GBIF 種名録", quizWiki: "ウィキペディア", avatarPick: "自分の肖像を設定", atlasTitle: "海錯分布図", atlasHint: "赤い点の番号は館蔵番号です。点を押すと右側に概要が表示され、続けて押して見比べられます。", atlasPanelHint: "地図上の赤い点を押すと、ここに概要が表示されます。続けて押して海域ごとに見比べられます。", atlasPanelHabitats: "記載海域：",
     motionStatic: "静態展示室", motionDynamic: "動態展示室", motionModeLabel: "展示室の閲覧形式", motionKicker: "水墨の海 · 館蔵番号順", motionHint: "跳ねる海錯を選ぶと、その館蔵記録が開きます", motionPause: "一時停止", motionResume: "再開", motionOpen: "この館蔵を開く",
     backToHall: "展示室に戻る", collectionRecord: "館蔵記録", historicalName: "種の古称", alias: "種の古別称", modernName: "種の今称",
     englishName: "種の英語名", latinName: "種のラテン学名", painting: "『海錯図』の絵画", realPhoto: "種の実写画像",
@@ -269,7 +269,7 @@ const UI = {
   },
   fr: {
     skip: "Aller au contenu", siteTitle: "Le Cabinet maritime Qing", siteSubtitle: "Catalogue des créatures marines · Histoire naturelle numérique", menu: "Ouvrir la navigation",
-    navIntro: "Plonger · Préface", navReturnFishing: "Retour à la pêche", navBony: "Poissons osseux", navSoft: "Cartilagineux & mollusques", navOther: "Autres animaux marins", navChat: "Dialogue avec Nie Huang",
+    navIntro: "Plonger · Préface", navFishing: "Pêche en mer", navBony: "Poissons osseux", navSoft: "Cartilagineux & mollusques", navOther: "Autres animaux marins", navChat: "Dialogue avec Nie Huang",
     heroEyebrow: "Un classique du Musée du Palais · Histoire naturelle numérique", heroTitleTop: "Cabinet", heroTitleBottom: "maritime Qing",
     heroMotto: "Un album de merveilles, un océan de savoirs.<br>Suivre le pinceau de Nie Huang à travers les siècles.", enter: "Plonger dans la mer", readPreface: "Dérouler la préface",
     statOriginal: "entrées d’origine", statDigital: "pièces cataloguées", statLanguages: "langues de lecture", prefaceEyebrow: "Prologue · Avant la descente",
@@ -282,7 +282,7 @@ const UI = {
     items: "pièces cataloguées", searchPlaceholder: "Rechercher un nom ancien, moderne ou latin", swipeHint: "Faites défiler horizontalement, choisissez une fenêtre", previous: "Pièces précédentes", next: "Pièces suivantes",
     noResults: "Aucune pièce correspondante. Veuillez modifier la recherche.", unverified: "Non vérifié", viewRecord: "Ouvrir la fiche",
     catalogButton: "Catalogue", catalogEyebrow: "Index général", catalogTitle: "Catalogue des collections", catalogHint: "Numéro · Nom ancien & latin", catalogVisited: "Consulté", catalogClose: "Fermer le catalogue",
-    quizEyebrow: "Petite question", quizQuestion: "Lequel de ces êtres est un proche parent de {name} ?", quizCorrect: "Bonne réponse", quizWrong: "Mauvaise réponse", quizAnswer: "Bonne réponse : {name}", quizSource: "Classification : référentiel GBIF", quizWiki: "Wikipédia", avatarPick: "Choisir mon portrait", atlasTitle: "Atlas de répartition", atlasHint: "Chaque point rouge porte un numéro de collection : cliquez pour ouvrir l’espèce. Les aires suivent les mers mentionnées dans la collection.",
+    quizEyebrow: "Petite question", quizQuestion: "Lequel de ces êtres est un proche parent de {name} ?", quizCorrect: "Bonne réponse", quizWrong: "Mauvaise réponse", quizAnswer: "Bonne réponse : {name}", quizSource: "Classification : référentiel GBIF", quizWiki: "Wikipédia", avatarPick: "Choisir mon portrait", atlasTitle: "Atlas de répartition", atlasHint: "Les points rouges portent les numéros d’inventaire. Cliquez pour afficher un aperçu à droite, puis enchaînez les points.", atlasPanelHint: "Cliquez sur un point rouge pour afficher un aperçu ici ; enchaînez les points pour comparer les espèces.", atlasPanelHabitats: "Mers mentionnées : ",
     motionStatic: "Galerie statique", motionDynamic: "Galerie vivante", motionModeLabel: "Mode de visite de la galerie", motionKicker: "Mer à l’encre · Dans l’ordre de la collection", motionHint: "Choisissez une créature jaillissante pour ouvrir sa fiche de collection", motionPause: "Pause", motionResume: "Reprendre", motionOpen: "Voir cette pièce",
     backToHall: "Retour à la galerie", collectionRecord: "Fiche de collection", historicalName: "Nom historique", alias: "Alias historique", modernName: "Nom moderne",
     englishName: "Nom anglais", latinName: "Nom scientifique latin", painting: "Peinture du Hai Cuo Tu", realPhoto: "Portrait moderne",
@@ -317,7 +317,7 @@ const UI = {
   },
   ru: {
     skip: "Перейти к содержанию", siteTitle: "Морской кабинет Цин", siteSubtitle: "Каталог морских существ · Цифровая натуральная история", menu: "Открыть навигацию",
-    navIntro: "Погружение · Предисловие", navReturnFishing: "Вернуться к рыбалке", navBony: "Костные рыбы", navSoft: "Хрящевые и моллюски", navOther: "Прочие морские животные", navChat: "Беседа с Не Хуаном",
+    navIntro: "Погружение · Предисловие", navFishing: "Морская рыбалка", navBony: "Костные рыбы", navSoft: "Хрящевые и моллюски", navOther: "Прочие морские животные", navChat: "Беседа с Не Хуаном",
     heroEyebrow: "Классика Музея Гугун · Цифровая натуральная история", heroTitleTop: "Морской", heroTitleBottom: "кабинет Цин",
     heroMotto: "Один альбом чудес — половина океана.<br>За кистью Не Хуана сквозь века.", enter: "Погрузиться в море", readPreface: "Развернуть предисловие",
     statOriginal: "записей в оригинале", statDigital: "каталогизированных экспонатов", statLanguages: "языков чтения", prefaceEyebrow: "Пролог · Перед погружением",
@@ -330,7 +330,7 @@ const UI = {
     items: "каталогизированных экспонатов", searchPlaceholder: "Поиск по древнему, современному или латинскому названию", swipeHint: "Прокрутите вбок и выберите окно", previous: "Предыдущие экспонаты", next: "Следующие экспонаты",
     noResults: "Подходящих экспонатов нет. Измените запрос.", unverified: "Не установлено", viewRecord: "Открыть запись",
     catalogButton: "Каталог", catalogEyebrow: "Общий указатель", catalogTitle: "Каталог коллекции", catalogHint: "Номер · Древнее название и латынь", catalogVisited: "Просмотрено", catalogClose: "Закрыть каталог",
-    quizEyebrow: "Небольшой вопрос", quizQuestion: "Кто из перечисленных — близкий родственник {name}?", quizCorrect: "Верно", quizWrong: "Неверно", quizAnswer: "Правильный ответ: {name}", quizSource: "Систематика: справочник GBIF", quizWiki: "Википедия", avatarPick: "Загрузить свой портрет", atlasTitle: "Атлас распространения", atlasHint: "Каждая красная точка несёт номер экспоната: нажмите, чтобы открыть вид. Ареалы даны по водам, указанным в собрании.",
+    quizEyebrow: "Небольшой вопрос", quizQuestion: "Кто из перечисленных — близкий родственник {name}?", quizCorrect: "Верно", quizWrong: "Неверно", quizAnswer: "Правильный ответ: {name}", quizSource: "Систематика: справочник GBIF", quizWiki: "Википедия", avatarPick: "Загрузить свой портрет", atlasTitle: "Атлас распространения", atlasHint: "Красные точки — номера экспонатов. Нажмите, чтобы увидеть краткую справку справа; точки можно перебирать подряд.", atlasPanelHint: "Нажмите на любую красную точку — здесь появится краткая справка. Точки можно перебирать, сравнивая виды.", atlasPanelHabitats: "Указанные воды: ",
     motionStatic: "Статичный зал", motionDynamic: "Живой зал", motionModeLabel: "Режим просмотра зала", motionKicker: "Тушевое море · В порядке собрания", motionHint: "Нажмите на выпрыгнувшее существо, чтобы открыть его музейную запись", motionPause: "Пауза", motionResume: "Продолжить", motionOpen: "Открыть экспонат",
     backToHall: "Вернуться в зал", collectionRecord: "Музейная запись", historicalName: "Древнее название", alias: "Древнее второе название", modernName: "Современное название",
     englishName: "Английское название", latinName: "Латинское научное название", painting: "Рисунок из «Хай цо ту»", realPhoto: "Современное изображение",
@@ -374,7 +374,7 @@ const INTRO = {
     "晚期（1687年后），聂璜云游各地，正如其于《图海错序》中所言：“客淮阳，访海物于河北、天津，多不及浙，水寒故也。游滇、黔、荆、豫而后，近客闽几六载，所见海物益奇而多，水热故也。”在这一时期，他编纂绘制了经典的《海错图》四册书稿。",
     "聂璜《海错图》原系四册，纸本，纵31.5厘米，横67.3厘米，设色画155开。其中原共录海错371种，各系说（介绍）赞（聂璜创作的短赋）。第一至三册《海错图》现藏于北京故宫博物院，略有遗憾的是，《第四册》海错图目前已失群，曾藏于台北博物院。",
     "《海错图》以其标本式的构图，为我们精心展示出371种海洋生物，其在我国传统的花鸟画史上，可谓独树一帜。此外，2011年夏，在故宫博物院《海错图》物种查证组组长王祖望先生与《中华大典·动物分典》编委会的不懈努力下，《海错图》前三册中可考海生物的今名、分类与拉丁学名已全部被考证。这一工作旨在基于《海错图》已有的极高历史、艺术价值基础上，向中外人文、博物爱好者进一步介绍其严谨的科学价值。",
-    "本网页以故宫博物院2014年版《清宫海错图》为可靠数据来源，向一切对《海错图》以及中国古典博物学怀有兴趣者开放（系统拥有中文，英文，德文，日语，法语，俄语）。这里，笔者根据《海错图》中的大框架分出了“硬骨类”“软骨&软体类”“其他海兽”三个展厅，纳入了原抄本371类海错中分类学下不重复、有代表性且大多科学可考的94类海生物。其中，游览者可在每个展厅看到由聂璜手绘的海生物工画、《海错图》原文描述、物种对应的当今生物学分类与图片、物种在中国附近海域的分布、濒危状态以及其3D还原模型。在了解了物种的基本信息后，游览者可回到“循海图，入沧溟”板块体验捕鱼的娱乐。"
+    "本网页以故宫博物院2014年版《清宫海错图》为可靠数据来源，向一切对《海错图》以及中国古典博物学怀有兴趣者开放（系统拥有中文，英文，德文，日语，法语，俄语）。这里，笔者根据《海错图》中的大框架分出了“硬骨类”“软骨&软体类”“其他海兽”三个展厅，纳入了原抄本371类海错中分类学下不重复、有代表性且大多科学可考的94类海生物。其中，游览者可在每个展厅看到由聂璜手绘的海生物工画、《海错图》原文描述、物种对应的当今生物学分类与图片、物种在中国附近海域的分布、濒危状态以及其3D还原模型。在了解了物种的基本信息后，游览者可进入“循海图，入沧溟”板块体验捕鱼的娱乐。"
   ],
   en: [
     "Hai cuo was a collective term in historical China for the great variety of products and creatures drawn from the sea. The Tribute of Yu in the Book of Documents states: “The tribute was salt and fine hemp; the sea offered things in profusion.” Here cuo conveys intricacy, variety and abundance. Research suggests that people in China were using this collective expression even before the Western Han dynasty.",
@@ -467,7 +467,7 @@ const INTRO_FIGURES = [
   }
 ];
 
-const state = { lang: "zh", page: "intro", detailId: null, hasUserMessages: false };
+const state = { lang: "zh", page: "intro", detailId: null, atlasId: null, hasUserMessages: false };
 const species = Array.isArray(window.SPECIES_DATA) ? window.SPECIES_DATA : [];
 const assets = window.ASSET_MANIFEST || {};
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -577,6 +577,8 @@ function setLanguage(language) {
 
 /* 前言分布图：按各物种所载海域取中心点，同簇物种排成小方阵后再松弛避让，红点编号对应馆藏序号 */
 const ATLAS_CELL = 40;
+/* 原图 1904×1242，左右两侧是无内容的留白，只取横向 260→1540 一段；红点坐标随裁切同步换算 */
+const ATLAS_CROP = { x: 260, y: 0, w: 1280, h: 1242 };
 
 function atlasPoints() {
   const groups = new Map();
@@ -634,10 +636,56 @@ function renderAtlas() {
   overlay.innerHTML = atlasPoints().map((point) => {
     const item = species.find((entry) => entry.id === point.id);
     const label = item ? `NO. ${String(point.id - 1).padStart(3, "0")} · ${ancientDisplayName(item)}` : "";
-    const left = (point.x / 1904) * 100;
-    const top = (point.y / 1242) * 100;
-    return `<button class="atlas-dot" type="button" data-species="${point.id}" style="left:${left.toFixed(2)}%;top:${top.toFixed(2)}%" title="${escapeHTML(label)}" aria-label="${escapeHTML(label)}"><span>${point.id - 1}</span></button>`;
+    const left = ((point.x - ATLAS_CROP.x) / ATLAS_CROP.w) * 100;
+    const top = ((point.y - ATLAS_CROP.y) / ATLAS_CROP.h) * 100;
+    const active = state.atlasId === point.id ? " is-active" : "";
+    return `<button class="atlas-dot${active}" type="button" data-atlas-species="${point.id}" style="left:${left.toFixed(2)}%;top:${top.toFixed(2)}%" title="${escapeHTML(label)}" aria-label="${escapeHTML(label)}"><span>${point.id - 1}</span></button>`;
   }).join("");
+  renderAtlasPanel(state.atlasId);
+}
+
+/* 右栏简要档案：先给古称、今称、学名、所载海域与一段提要，需细读再展阅馆藏 */
+function renderAtlasPanel(id) {
+  const panel = $("#atlas-panel");
+  if (!panel) return;
+  const item = id ? species.find((entry) => entry.id === Number(id)) : null;
+  if (!item) {
+    panel.innerHTML = `<div class="atlas-panel-empty"><img class="atlas-panel-cover" src="1.%E5%89%8D%E8%A8%80.png" alt="" loading="lazy"><p class="atlas-panel-hint">${escapeHTML(t("atlasPanelHint"))}</p></div>`;
+    return;
+  }
+  const regions = (item.habitats || [])
+    .map((key) => REGIONS[key])
+    .filter(Boolean)
+    .map((region) => region[state.lang] || region.zh);
+  const summary = localizedDescription(item) || item.original || "";
+  const brief = summary.length > 132 ? `${summary.slice(0, 132)}…` : summary;
+  panel.innerHTML = `
+    <p class="atlas-panel-eyebrow">${escapeHTML(t("collectionRecord"))} · NO. ${String(item.id - 1).padStart(3, "0")}</p>
+    <div class="atlas-panel-media">
+      <figure class="atlas-panel-figure"><img src="${escapeHTML(assetFor(item.id, "p"))}" alt="${escapeHTML(item.ancient)}" loading="lazy"></figure>
+      <div class="atlas-panel-model"><span class="atlas-panel-model-tag">${escapeHTML(t("modelTitle"))}</span>${modelSlot(item)}</div>
+    </div>
+    <h3>${escapeHTML(item.ancient)}</h3>
+    <p class="atlas-panel-name">${escapeHTML(localizedModernName(item))}${item.latin ? ` · <em>${escapeHTML(item.latin)}</em>` : ""}</p>
+    ${regions.length ? `<p class="atlas-panel-regions">${escapeHTML(t("atlasPanelHabitats"))}${escapeHTML(regions.join(state.lang === "zh" || state.lang === "ja" ? "、" : ", "))}</p>` : ""}
+    <p class="atlas-panel-brief">${escapeHTML(brief)}</p>
+    <button class="atlas-panel-open primary-button" type="button" data-species="${item.id}"><span>${escapeHTML(t("viewRecord"))}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></button>`;
+}
+
+/* 简要档案里的三维影像：直接播馆藏同一条录像，无录像时给出说明 */
+function modelSlot(item) {
+  const video = assetFor(item.id, "v");
+  if (!video) return `<span class="atlas-panel-model-missing">${escapeHTML(t("noModelKnown"))}</span>`;
+  return `<video class="atlas-panel-video" src="${escapeHTML(video)}" poster="${escapeHTML(assetFor(item.id, "p"))}" autoplay muted loop playsinline preload="metadata" disablepictureinpicture aria-label="${escapeHTML(t("modelTitle"))}"></video>`;
+}
+
+/* 点红点只换右栏，页面不跳走，因而可连续点按比较 */
+function selectAtlasSpecies(id) {
+  state.atlasId = Number(id);
+  $$("#atlas-overlay .atlas-dot").forEach((dot) => {
+    dot.classList.toggle("is-active", Number(dot.dataset.atlasSpecies) === state.atlasId);
+  });
+  renderAtlasPanel(state.atlasId);
 }
 
 function renderIntro() {
@@ -1500,6 +1548,8 @@ function bindEvents() {
     if (pageButton && pageButton !== document.body) showPage(pageButton.dataset.page);
     const languageButton = event.target.closest("[data-lang]");
     if (languageButton) setLanguage(languageButton.dataset.lang);
+    const atlasButton = event.target.closest("[data-atlas-species]");
+    if (atlasButton) selectAtlasSpecies(atlasButton.dataset.atlasSpecies);
     const speciesButton = event.target.closest("[data-species]");
     if (speciesButton) openSpecies(Number(speciesButton.dataset.species), speciesButton);
     const scrollButton = event.target.closest("[data-scroll]");
@@ -1565,20 +1615,26 @@ function initRailAutoPlay() {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const rails = $$(".specimen-rail");
   if (!rails.length) return;
-  const speed = 16;
+  const speed = 34;
   let pausedUntil = 0;
-  let hovering = null;
   let last = 0;
   const offsets = new Map();
   const hold = (ms) => { pausedUntil = Math.max(pausedUntil, performance.now() + ms); };
   const releaseSnap = (rail) => { if (rail.style.scrollSnapType) rail.style.scrollSnapType = ""; };
   rails.forEach((rail) => {
     ["pointerdown", "touchstart", "wheel", "keydown"].forEach((type) => {
-      rail.addEventListener(type, () => { releaseSnap(rail); offsets.delete(rail); hold(4200); }, { passive: true });
+      rail.addEventListener(type, () => { releaseSnap(rail); offsets.delete(rail); hold(2600); }, { passive: true });
     });
-    rail.addEventListener("mouseenter", () => { hovering = rail; });
-    rail.addEventListener("mouseleave", () => { hovering = null; offsets.delete(rail); hold(1200); });
-    rail.addEventListener("focusin", () => { releaseSnap(rail); offsets.delete(rail); hold(4200); });
+    /* 指针停在卡片上只短暂让行：手停下约两秒半后自动续放，不会一碰就永久停住 */
+    let moveHold = 0;
+    rail.addEventListener("mousemove", () => {
+      const now = performance.now();
+      if (now - moveHold < 900) return;
+      moveHold = now;
+      hold(2600);
+    }, { passive: true });
+    rail.addEventListener("mouseleave", () => { offsets.delete(rail); hold(600); });
+    rail.addEventListener("focusin", () => { releaseSnap(rail); offsets.delete(rail); hold(2600); });
   });
   const step = (now) => {
     requestAnimationFrame(step);
@@ -1591,7 +1647,7 @@ function initRailAutoPlay() {
     const rail = $(`#${state.page}-rail`);
     if (!rail) return;
     /* 详情展开、鼠标停留或刚操作过，都把滚动交回访客 */
-    if (!delta || document.hidden || state.detailId !== null || hovering || now < pausedUntil) {
+    if (!delta || document.hidden || state.detailId !== null || now < pausedUntil) {
       offsets.delete(rail);
       return;
     }
@@ -1624,8 +1680,9 @@ function initialize() {
   resetChat();
   bindEvents();
   initRailAutoPlay();
+  /* 首页即博物馆；垂钓作为导航中的一个次入口，仅在带 #/fish 时直达 */
   const initialPage = location.hash.replace(/^#\//, "");
-  showPage(["intro", ...Object.keys(HALLS), "fish", "chat"].includes(initialPage) ? initialPage : "fish", false);
+  showPage(["intro", ...Object.keys(HALLS), "fish", "chat"].includes(initialPage) ? initialPage : "intro", false);
 }
 
 initialize();

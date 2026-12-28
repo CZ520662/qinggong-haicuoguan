@@ -472,6 +472,42 @@
 .df-result-media figure:first-child img { padding: 10px; background: #eee3c5; }
 .df-result-media figcaption { padding: 10px 12px; font-size: 11px; text-align: center; }
 .df-result-media.single { grid-template-columns: 1fr; }
+/* 捕获弹窗里的可交互三维模型：拖动旋转，双击进馆藏小窗 */
+.df-model-viewer {
+  position: relative;
+  width: 100%;
+  background: radial-gradient(circle at 50% 38%, #f6efdb, #e6dabb 68%, #d9caa5);
+  cursor: grab;
+  touch-action: none;
+}
+.df-model-viewer:active { cursor: grabbing; }
+.df-model-viewer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 118%, rgba(9, 39, 45, .16), transparent 60%);
+}
+.df-model-viewer canvas { display: block; width: 100%; height: auto; }
+.df-result-media.single .df-model-viewer { max-width: 430px; margin: 0 auto; }
+/* 捕获弹窗里的可交互三维模型：拖动旋转，双击进馆藏小窗 */
+.df-model-viewer {
+  position: relative;
+  width: 100%;
+  background: radial-gradient(circle at 50% 38%, #f6efdb, #e6dabb 68%, #d9caa5);
+  cursor: grab;
+  touch-action: none;
+}
+.df-model-viewer:active { cursor: grabbing; }
+.df-model-viewer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 118%, rgba(9, 39, 45, .16), transparent 60%);
+}
+.df-model-viewer canvas { display: block; width: 100%; height: auto; }
+.df-result-media.single .df-model-viewer { max-width: 430px; margin: 0 auto; }
 .df-result-recipe { margin: 12px 0 0; padding: 12px 14px; border: 1px solid rgba(37, 45, 41, .14); border-radius: 9px; background: rgba(238, 227, 197, .34); color: #4f574f; font-size: 12px; line-height: 1.8; }
 .df-result-unlock { margin-top: 16px; padding: 13px; border: 1px solid rgba(156, 57, 44, .2); border-radius: 9px; background: rgba(156, 57, 44, .055); color: #75291f; font-size: 12px; line-height: 1.7; text-align: center; }
 .df-result-dialog .df-dialog-foot { justify-content: center; }
@@ -690,10 +726,23 @@ html[lang="ja"] .df-next-button { border-color: rgba(227, 196, 106, .6); color: 
   transition: opacity .7s ease;
 }
 .df-stage[data-weather="clear"] .df-sky-layer {
-  opacity: .42;
+  opacity: .88;
   background:
-    radial-gradient(ellipse 30% 7% at 72% 13%, rgba(255, 255, 255, .85), transparent 72%),
-    radial-gradient(ellipse 22% 5% at 24% 20%, rgba(255, 255, 255, .6), transparent 74%);
+    radial-gradient(ellipse 22% 5% at 62% 28%, rgba(255, 255, 255, .95), rgba(255, 255, 255, .6) 48%, transparent 78%),
+    radial-gradient(ellipse 14% 3.6% at 72% 33%, rgba(255, 255, 255, .82), transparent 76%),
+    radial-gradient(ellipse 18% 4.2% at 26% 31%, rgba(255, 255, 255, .78), transparent 76%),
+    radial-gradient(ellipse 11% 3% at 33% 36%, rgba(255, 255, 255, .6), transparent 78%),
+    radial-gradient(ellipse 16% 2.2% at 46% 40%, rgba(255, 255, 255, .5), transparent 80%);
+  animation: df-cloud-drift 30s ease-in-out infinite alternate;
+}
+.df-stage[data-weather="gale"] .df-sky-layer {
+  opacity: 1;
+  background:
+    radial-gradient(ellipse 44% 11% at 14% 26%, rgba(252, 253, 255, .96), rgba(226, 233, 239, .88) 46%, rgba(168, 183, 194, .5) 70%, transparent 86%),
+    radial-gradient(ellipse 36% 8% at 58% 22%, rgba(255, 255, 255, .98), rgba(220, 229, 236, .9) 50%, rgba(160, 176, 188, .44) 72%, transparent 88%),
+    radial-gradient(ellipse 28% 7% at 88% 34%, rgba(246, 250, 252, .92), rgba(206, 216, 225, .76) 52%, transparent 80%),
+    linear-gradient(to bottom, rgba(150, 167, 182, .45), rgba(140, 158, 172, .16) 42%, transparent 64%);
+  animation: df-cloud-drift 8s ease-in-out infinite alternate;
 }
 .df-stage[data-weather="windy"] .df-sky-layer {
   opacity: 1;
@@ -728,11 +777,11 @@ html[lang="ja"] .df-next-button { border-color: rgba(227, 196, 106, .6); color: 
   top: 0;
   z-index: 2;
   display: none;
-  width: 160px;
+  width: 300px;
   pointer-events: none;
   transform-origin: 50% 50%;
-  will-change: transform, opacity, width;
-  filter: drop-shadow(0 12px 18px rgba(4, 32, 42, .38)) saturate(1.06) contrast(1.04);
+  will-change: transform, opacity;
+  filter: drop-shadow(0 12px 18px rgba(4, 32, 42, .38)) saturate(1.22) contrast(1.16);
 }
 
 .df-catch-fish img {
@@ -840,47 +889,43 @@ html[lang="ja"] .df-next-button { border-color: rgba(227, 196, 106, .6); color: 
 }
 
 
-/* ── 垂钓为压倒性主页面：进站即全屏，博物馆导览仅在馆内出现 ── */
+/* ── 垂钓降为博物馆的一个次级入口：两处共用同一套顶部导览，不再用“返回”按钮割裂 ── */
 body[data-page="fish"] .site-header {
-  top: 0;
-  bottom: auto;
-  left: auto;
-  right: 0;
-  position: fixed;
-  z-index: 60;
-  width: auto;
-  height: auto;
-  padding: 0;
-  border-bottom: 0;
-  background: none;
-  box-shadow: none;
-  backdrop-filter: none;
-  pointer-events: none;
+  background: linear-gradient(110deg, rgba(8, 38, 46, 0.97), rgba(14, 52, 58, 0.97));
+  border-bottom: 1px solid rgba(234, 195, 79, 0.22);
+  backdrop-filter: blur(16px);
 }
-body[data-page="fish"] .df-header-actions { padding-right: 194px; }
-body[data-page="fish"] .site-header > *:not(.language-switch) { display: none; }
-body[data-page="fish"] .site-header .language-switch {
-  pointer-events: auto;
-  margin: 12px 14px 0;
-  padding: 3px;
-  border: 1px solid rgba(234, 195, 79, .32);
-  border-radius: 999px;
-  background: rgba(3, 18, 26, .55);
-  backdrop-filter: blur(10px);
-}
-body[data-page="fish"] .site-header .language-switch button { color: rgba(240, 245, 234, .72); }
+body[data-page="fish"] .brand-copy strong { color: #f2f7ef; }
+body[data-page="fish"] .brand-copy small { color: rgba(238, 246, 238, 0.55); }
+body[data-page="fish"] .nav-item { color: rgba(238, 246, 238, 0.76); }
+body[data-page="fish"] .nav-item:hover,
+body[data-page="fish"] .nav-item.is-active { color: var(--imperial); }
+body[data-page="fish"] .nav-item::after { background: var(--imperial); }
+body[data-page="fish"] .catalog-toggle,
+body[data-page="fish"] .menu-toggle.icon-button { color: #eef6ee; border-color: rgba(238, 246, 238, 0.24); }
+body[data-page="fish"] .catalog-toggle:hover,
+body[data-page="fish"] .menu-toggle.icon-button:hover { background: rgba(234, 195, 79, 0.16); }
+body[data-page="fish"] .site-header .language-switch { border-color: rgba(234, 195, 79, 0.3); background: rgba(3, 18, 26, 0.5); }
+body[data-page="fish"] .site-header .language-switch button { color: rgba(240, 245, 234, 0.72); }
 body[data-page="fish"] .site-header .language-switch button.is-active { background: #eac34f; color: #0b232c; }
-body[data-page="fish"] .game-page { max-width: none; min-height: 0; padding: 0; }
+body[data-page="fish"] .df-header-actions { padding-right: 0; }
+/* 入海选海图是全屏固定层，需让出顶部导览栏的高度，标题才不会被挡住 */
+body[data-page="fish"] .df-launch { top: var(--header-height); }
+body[data-page="fish"] .game-page { max-width: none; min-height: 0; padding: var(--header-height) 0 0; }
 body[data-page="fish"] .df-prototype {
   display: flex;
   flex-direction: column;
-  height: 100vh;
-  height: 100dvh;
+  height: calc(100vh - var(--header-height));
+  height: calc(100dvh - var(--header-height));
   border: 0;
   border-radius: 0;
   box-shadow: none;
 }
 body[data-page="fish"] .df-stage { flex: 1 1 auto; height: auto; min-height: 0; }
+@media (max-width: 960px) {
+  body[data-page="fish"] .main-nav { background: #0d3238; border-bottom-color: rgba(234, 195, 79, 0.25); }
+  body[data-page="fish"] .nav-item { color: rgba(238, 246, 238, 0.86); }
+}
 /* WebGL 不可用时的兜底：直接铺静态海图，避免全黑 */
 .df-launch.df-fly-fallback { background: #04121c url("cangming/map-satellite.jpg") center / cover no-repeat; }
 .df-launch.df-fly-fallback .df-fly-canvas { display: none; }
